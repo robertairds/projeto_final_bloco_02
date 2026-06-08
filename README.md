@@ -63,3 +63,6 @@ Blindagem completa da API impedindo acessos não autorizados (**Erro 403 Forbidd
 * Liberação dos recursos de Produtos e Categorias apenas mediante o envio do cabeçalho `Authorization: Bearer <TOKEN>`.
 
 ---
+
+### 💻 Autor
+Desenvolvido por Roberta Rodrigues durante o bootcamp da Generation Brasil. 🚀
