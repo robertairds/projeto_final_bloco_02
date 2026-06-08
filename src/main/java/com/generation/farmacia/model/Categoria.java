@@ -17,6 +17,11 @@ public class Categoria {
 
     @NotBlank(message = "O atributo descrição é obrigatório!")
     private String descricao;
+    
+ //  mapear o relacionamento 1:N
+    @jakarta.persistence.OneToMany(fetch = jakarta.persistence.FetchType.LAZY, mappedBy = "categoria", cascade = jakarta.persistence.CascadeType.REMOVE)
+    @com.fasterxml.jackson.annotation.JsonIgnoreProperties("categoria")
+    private java.util.List<Produto> produto;
 
     // Getters e Setters
     public Long getId() {
